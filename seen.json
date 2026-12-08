@@ -9171,14 +9171,19 @@
     "aae83dd549a435948f9017530cd5ca4e2ca85e0af980223ce254b529e0f90bd7": 1796715515.705095,
     "7830d934555711f2f32fc150ccd878a36e1f92e5e4edc73f6673ed741653b1bf": 1796715515.705095,
     "85f60a9aa35dd8281fc50c38cea276aa954f97dbbbc082e9d42210e998d6b4f2": 1796715515.705095,
-    "ebaa0963e5e07212f3e43a302ac49a05a07460ea8fc7bb99b9a0e21c68f75cc7": 1796715515.705095
+    "ebaa0963e5e07212f3e43a302ac49a05a07460ea8fc7bb99b9a0e21c68f75cc7": 1796715515.705095,
+    "7593878281ec3c09f15ee6c7618a42925574beeae99af9bebb731f87a8d48a56": 1796759210.269212,
+    "7787d252e1c2ef8a1badf7fc86472040cdc7cd4bb315b39766d5f42e049aacb8": 1796759210.269212
   },
-  "last_run_utc": "2026-12-08T07:38:35.705095+00:00",
-  "sources_ok": 5,
+  "last_run_utc": "2026-12-08T19:46:50.269212+00:00",
+  "sources_ok": 2,
   "errors": [
-    "Google News Europe securite: HTTP Error 429: Too Many Requests",
-    "GDELT: HTTP Error 429: Too Many Requests"
+    "Google News Ukraine: HTTP Error 503: Service Unavailable",
+    "Google News Europe securite: HTTP Error 503: Service Unavailable",
+    "Geo 21/34 Belarus: HTTP Error 503: Service Unavailable",
+    "Geo 22/34 Slovakia: HTTP Error 503: Service Unavailable",
+    "GDELT: <urlopen error timed out>"
   ],
-  "last_articles": 307,
-  "last_sent": 12
+  "last_articles": 53,
+  "last_sent": 2
 }
