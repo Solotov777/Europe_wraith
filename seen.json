@@ -9247,9 +9247,15 @@
     "92ffa61229184e0bee21d94ea31828f7637cfbafe6da10dcb6819316de022823": 1797125582.11176,
     "7e820b9bfa9354a4ce5a13b4b4be5f40ad2042de0a3908f23191e9719b5471c6": 1797125582.11176
   },
-  "last_run_utc": "2026-12-13T01:33:02.111760+00:00",
-  "sources_ok": 7,
-  "errors": [],
-  "last_articles": 337,
-  "last_sent": 12
+  "last_run_utc": "2026-12-13T15:00:03.849988+00:00",
+  "sources_ok": 2,
+  "errors": [
+    "Google News Ukraine: HTTP Error 503: Service Unavailable",
+    "Google News Europe securite: HTTP Error 503: Service Unavailable",
+    "Geo 7/34 Poland: HTTP Error 503: Service Unavailable",
+    "Geo 8/34 Poland: HTTP Error 503: Service Unavailable",
+    "GDELT: HTTP Error 429: Too Many Requests"
+  ],
+  "last_articles": 60,
+  "last_sent": 0
 }
