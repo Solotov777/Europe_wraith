@@ -9269,13 +9269,16 @@
     "a7c0f8b5f4ba23fbbbaa16c540912a2defd7aee3192360705c413eea3f4bcc9c": 1797290787.468936,
     "97e28ca922be074daede6e7a28b3f9ecf7f84c43d39f99d3b726152d06fcc49d": 1797290787.468936,
     "0aed8e2a68a53102d3ae77a9c963269c15b2c01e60135dc2b5479987dcac739b": 1797290787.468936,
-    "7f53cf1bb585ca294419ca9f32b265d3923c58d3e5ddb7b266a79da9b58d0699": 1797290787.468936
+    "7f53cf1bb585ca294419ca9f32b265d3923c58d3e5ddb7b266a79da9b58d0699": 1797290787.468936,
+    "0eef01be42ae76b2f46c312f552a6dcf12f91fea8b536d09be59c4d3eebd0d58": 1797354113.629951
   },
-  "last_run_utc": "2026-12-14T23:26:27.468936+00:00",
-  "sources_ok": 6,
+  "last_run_utc": "2026-12-15T17:01:53.629951+00:00",
+  "sources_ok": 4,
   "errors": [
-    "GDELT: HTTP Error 429: Too Many Requests"
+    "Google News Ukraine: HTTP Error 429: Too Many Requests",
+    "Google News Europe securite: HTTP Error 429: Too Many Requests",
+    "Geo 4/34 Russia (European part): HTTP Error 429: Too Many Requests"
   ],
-  "last_articles": 319,
-  "last_sent": 12
+  "last_articles": 151,
+  "last_sent": 1
 }
