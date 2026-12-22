@@ -9548,9 +9548,14 @@
     "54d2880ed5577c7239b6c9d726e284446cca3d23c753b1acc7fb0fc5d6ea84d3": 1797899210.591572,
     "55a9a6484e1ee839864a1d80089b7fb54105623c516471ebb740a71183f0f1a0": 1797899210.591572
   },
-  "last_run_utc": "2026-12-22T00:26:50.591572+00:00",
-  "sources_ok": 7,
-  "errors": [],
-  "last_articles": 587,
-  "last_sent": 12
+  "last_run_utc": "2026-12-22T07:01:01.242723+00:00",
+  "sources_ok": 3,
+  "errors": [
+    "Google News Ukraine: HTTP Error 429: Too Many Requests",
+    "Google News Europe securite: HTTP Error 429: Too Many Requests",
+    "Geo 23/34 Germany: HTTP Error 429: Too Many Requests",
+    "GDELT: HTTP Error 429: Too Many Requests"
+  ],
+  "last_articles": 64,
+  "last_sent": 0
 }
