@@ -9955,11 +9955,18 @@
     "a30b53d3196842368b55917be1d2431acdb8b537ce0cdad38b0b96979ee9046b": 1798775107.444223,
     "06f020f817db4fb1da7f0144918adf49068b38b41c475db72bb9eec7afe67a22": 1798775107.444223,
     "baffb48b2682d2d747875dd1f52047e0aca98953db7c800a46b59edb4bb900f6": 1798775107.444223,
-    "6afd57b6df124cbce649588e3b4f1bdc87d933d416eadc4de9d4ef5eca240fc3": 1798775107.444223
+    "6afd57b6df124cbce649588e3b4f1bdc87d933d416eadc4de9d4ef5eca240fc3": 1798775107.444223,
+    "ecc2066ff334cae62f6cf434f3a61d5fe956a760dd3ce4734d23544895533782": 1798807328.620352
   },
-  "last_run_utc": "2027-01-01T03:45:07.444223+00:00",
-  "sources_ok": 7,
-  "errors": [],
-  "last_articles": 534,
-  "last_sent": 12
+  "last_run_utc": "2027-01-01T12:42:08.620352+00:00",
+  "sources_ok": 2,
+  "errors": [
+    "Google News Ukraine: HTTP Error 503: Service Unavailable",
+    "Google News Europe securite: HTTP Error 503: Service Unavailable",
+    "Geo 19/34 Finland: HTTP Error 503: Service Unavailable",
+    "Geo 20/34 Finland: HTTP Error 503: Service Unavailable",
+    "GDELT: HTTP Error 429: Too Many Requests"
+  ],
+  "last_articles": 62,
+  "last_sent": 1
 }
